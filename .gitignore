@@ -14,4 +14,5 @@ evals/docs-agent/runs/
 evals/config.yaml
 
 # WSL-era rsync artifact: Windows paths landed as literal filenames
-C:\*
+# (gitignore backslash is an escape, so the pattern needs \\)
+C:\\*
